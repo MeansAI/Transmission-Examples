@@ -1,5 +1,5 @@
 {
-  "originHash" : "2804a16785ddd8a0c139753a3d5bbe0e342eaa661dca68b0bde0c93c53a69744",
+  "originHash" : "5c214a79b7e91d3ada18f7a1ad159b1963738e48efe41910821fcf40a916ac19",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -251,6 +251,15 @@
       "state" : {
         "revision" : "395a77f0aa927f0ff73941d7ac35f2b46d47c9db",
         "version" : "1.6.3"
+      }
+    },
+    {
+      "identity" : "transmission",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/JustinMeans/Transmission.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "aa35ddfeb83aa5092bb30282d064f7e64262dd2e"
       }
     },
     {
