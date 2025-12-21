@@ -2,16 +2,10 @@ import Transmission
 import ChatTypes
 import Distributed
 import Foundation
-#if canImport(Darwin)
-import Darwin
-#else
-import Glibc
-#endif
 
 @main
 struct ChatClientApp {
     static func main() async throws {
-        setbuf(stdout, nil)
 
         let serverURL = ProcessInfo.processInfo.environment["CHAT_SERVER"] ?? "ws://localhost:8080/transmission"
         let userName = ProcessInfo.processInfo.environment["CHAT_USER"] ?? "User-\(UUID().uuidString.prefix(4))"
