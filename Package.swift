@@ -14,7 +14,7 @@ let package = Package(
         .executable(name: "ChatClient", targets: ["ChatClient"]),
     ],
     dependencies: [
-        .package(path: "../Transmission"),
+        .package(url: "https://github.com/JustinMeans/Transmission.git", branch: "main"),
         .package(url: "https://github.com/vapor/vapor.git", from: "4.100.0"),
     ],
     targets: [
